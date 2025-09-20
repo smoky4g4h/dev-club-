@@ -1,0 +1,117 @@
+.images{
+    align-items: end;
+}
+
+
+
+
+
+.h1{
+    align-items: center;
+    border: 4px;
+    background-color: rgb(94, 4, 4);
+    color: rgb(223, 127, 17);
+    border-radius: 5px;
+   
+}
+.h1:hover{
+    height: 55px;
+    width: 420px;
+    border: 5px;
+    background-color: rgb(21, 1, 1);
+    color: rgb(223, 127, 17);
+    border-radius: 5px;
+    text-decoration: underline;
+    text-transform: capitalize;
+    text-size-adjust: 30%;
+}
+.div1{
+    display: flex;
+    justify-content: space-evenly;
+    color: blue;
+    text-decoration: underline;
+    background-color: rgb(252, 160, 75);
+    border: 2px solid rgb(197, 74, 74);
+    text-shadow: 10%;
+}
+.div1:hover{
+    text-size-adjust: 80%;
+}
+#search{
+    height: 20px;
+    width: 400px;
+    background-color: rgb(224, 162, 95);
+    border: 2px;
+    border-radius: 5px;
+}
+.controls{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(123, 74, 74);
+    border: 4px;
+    border-radius: 5px;
+}
+.text{
+    display: flex;
+    background-color: bisque;
+    width: 100px;
+    border: 3px;
+    border-radius: 5px;
+    font-size: 90%;
+}
+.div2{
+    display: flex;
+    justify-content: space-evenly;
+    color: rgb(5, 5, 12);
+    text-decoration: ;
+    background-color: rgba(70, 187, 142, 0.526);
+    border: 2px solid rgb(197, 74, 74);
+    text-shadow: 30%;
+}
+.controls2{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(207, 161, 161);
+    border: 4px;
+    border-radius: 5px;
+}
+.div3{
+    display: flex;
+    justify-content: space-evenly;
+    color: rgb(5, 5, 12);
+    text-decoration: ;
+    background-color: rgba(70, 187, 142, 0.526);
+    border: 2px solid rgb(197, 74, 74);
+    text-shadow: 30%;
+}
+.div4{
+    display: flex;
+    width: 90PX;
+    color: rgb(5, 5, 12);
+    text-decoration: ;
+    background-color: rgba(241, 232, 51, 0.526);
+    border: 2px solid rgb(203, 159, 159);
+    border-radius: 10px;
+    text-shadow: 30%;
+}
+#search1{
+    height: 20px;
+    width: 200px;
+    background-color: rgb(129, 189, 125);
+    border: 2px;
+    border-radius: 8px;
+}
+#search2{
+    height: 20px;
+    width: 200px;
+    background-color: rgb(129, 189, 125);
+    border: 2px;
+    border-radius: 8px;
+}
+#search3{
+    height: 20px;
+    width: 200px;
+    background-color: rgb(129, 189, 125);
+    border: 2px;
+    border-radius: 8px;
+}
